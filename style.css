@@ -1,0 +1,47 @@
+body{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container{
+    background: #000;
+    height: 728px;
+    width: 645px;
+    display: grid;
+    grid-template-columns: 150px 200px 200px 50px;
+    grid-template-rows: 200px 300px 100px;
+    gap: 15px;
+    border: 2px solid black;
+}
+
+.box{
+    background: #fff;
+}
+
+.white3{
+    grid-area: 3 / 2 / 4 / 4;
+    grid-row: span 2;
+}
+
+.white1{
+    /* border-bottom: 10px solid black; */
+    margin-bottom: 10px;
+}
+
+.red{
+    background: red;
+    grid-area: 1 / 2/ 3 / 5;
+}
+
+.blue{
+    background: blue;
+    grid-row: span 2;
+}
+
+.yellow{
+    background: yellow;
+}
